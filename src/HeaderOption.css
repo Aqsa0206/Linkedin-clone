@@ -1,0 +1,27 @@
+.headerOption{
+    display: flex;
+    color: gray;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 20px;
+    cursor: pointer; 
+    /*as you bring cursor to header options it will change into finger pointer instead of arrow*/
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 10px;
+    
+}
+
+.headerOption:hover{
+    color: black;
+}
+
+.headerOption_text{
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.headerOption_icon{
+    object-fit: contain;
+    height: 25px !important;
+    width: 25px !important;
+}

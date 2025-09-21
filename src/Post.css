@@ -1,0 +1,82 @@
+.post{
+    background-color: white;
+    border: 1px solid lightgrey;
+    border-radius: 10px;
+    padding: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 10px;
+    
+}
+
+.post_header{
+    display: flex;
+    align-items: center;
+    margin-right: 15px;
+}
+
+.post_avatar{
+    margin-right: 10px;
+}
+
+.post_info > p{
+    font-size: 14px;
+    color: gray;
+}
+
+.post_container{
+    margin-bottom: 15px;
+}
+
+.post_body{
+    overflow-wrap: anywhere;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    margin-left: 50px;
+    font-size: 15px;
+    font-weight: 360;
+}
+
+
+.post_buttons{
+    border-top: 0.1px solid lightgrey;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.comment_dropdown{
+    display: flex;
+    margin-top: 20px;
+    align-items: center;
+}
+
+.avatar{
+    margin-right: 5px;
+}
+
+.comment_input{
+    border: 2px solid darkgray;
+    border-radius: 30px;
+    padding: 5px;
+    color: gray;
+    padding-left: 5px;
+    padding-right: 15px;
+    width: 100%;
+}
+
+.comment_input > form{
+    display: flex;
+    width: 100%;
+}
+
+.comment_input > form > input{
+    border: none;
+    flex: 1;
+    margin-left: 10px;
+    outline-width: 0;
+    font-weight: 600;
+}
+
+.comment_input > form > button{
+    display: none;
+}
+

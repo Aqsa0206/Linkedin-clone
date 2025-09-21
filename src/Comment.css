@@ -1,0 +1,33 @@
+.comment {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  width: fit-content;
+  max-width: 600px;
+}
+
+.comment_header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.comment_info h3{
+    font-size: 14px;
+}
+
+.comment_info p{
+    font-size: 12px;
+    color: grey;
+}
+
+.comment_body{
+    font-size: 14px;
+    margin-left: 40px;
+}
+
+.comment_avatar {
+  margin-right: 8px;
+  width: 32px !important;
+  height: 30px !important;
+}

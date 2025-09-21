@@ -1,0 +1,67 @@
+.feed{
+    flex: 0.4;
+    margin: 0 20px;
+}
+
+.feed_inputContainer{
+    background-color: white;
+    border: 1px solid lightgrey;
+    padding: 10px;
+    padding-bottom: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.hr_tag{
+    margin-top: -4px;
+    margin-bottom: 16px;
+    color: lightgray;
+}
+
+.feed_inputDisplay{
+    display: flex;
+    align-items: center;
+}
+
+.feed_input{
+    border: 1px solid lightgray;
+    border-radius: 30px;
+    display: flex;
+    padding: 15px;
+    color: gray;
+    padding-left: 15px;
+    flex: 1;
+}
+
+.feed_avatar{
+    margin-right: 8px;
+}
+
+.feed_input > form{
+    display: flex;
+    width: 100%;
+}
+
+.feed_input > form > input{
+    border: none;
+    flex: 1;
+    margin-left: 10px;
+    outline-width: 0;
+    font-weight: 600;
+}
+
+.feed_input > form > input::placeholder{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    color: #494848;
+    font-size: medium;
+}
+
+.feed_input > form > button{
+    display: none;
+}
+
+.feed_inputOption{
+    display: flex;
+    justify-content: space-evenly;
+}

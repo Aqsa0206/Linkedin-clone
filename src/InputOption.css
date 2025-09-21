@@ -1,0 +1,19 @@
+.inputOption{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+    color: #494848;
+    padding: 3px;
+    cursor: pointer;
+}
+
+.inputOption > p {
+    margin: 5px;
+    font-weight: 600;
+}
+
+.inputOption:hover{
+    background-color: whitesmoke;
+    border-radius: 10px;
+}

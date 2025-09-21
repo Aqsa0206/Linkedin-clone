@@ -1,0 +1,18 @@
+.app{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    min-height: 100vh;
+    background-color: #f3f2ef;
+    align-items: center;
+}
+
+.app_body{
+    display: flex;
+    margin-top: 40px;
+    width: 1200px;
+    align-items: flex-start;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+}
